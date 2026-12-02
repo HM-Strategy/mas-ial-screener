@@ -1,5 +1,23 @@
 [
   {
+    "name": "MS Singapore Pte Ltd",
+    "aliases": [],
+    "type": "Investor Alert List",
+    "date_added": "2026-12-02",
+    "description": "",
+    "website": "https://www.msinig.com/#/index ; https://www.msinpc.com/wap/#/home",
+    "email": ""
+  },
+  {
+    "name": "Forex Wizard Pte Ltd",
+    "aliases": [],
+    "type": "Investor Alert List",
+    "date_added": "2026-12-01",
+    "description": "",
+    "website": "",
+    "email": ""
+  },
+  {
     "name": "AlphaHedge Holdings Ltd",
     "aliases": [],
     "type": "Investor Alert List",
@@ -2088,13 +2106,13 @@
     "email": "admin@sevenscapital.com.sg"
   },
   {
-    "name": "Juno Markets (managed by Guinevere Global Pte Ltd)",
+    "name": "Guinevere Global Pte Ltd",
     "aliases": [],
     "type": "Investor Alert List",
     "date_added": "2021-10-13",
     "description": "",
-    "website": "http://junomarkets.info/en",
-    "email": "accounts@junomarkets.com"
+    "website": "",
+    "email": ""
   },
   {
     "name": "Cahaya Maju Investment",
